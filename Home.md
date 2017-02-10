@@ -1,1 +1,1 @@
-* [API]()
+* [API](https://github.com/yabuchan/locatory/wiki/APIs)
