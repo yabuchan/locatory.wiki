@@ -32,3 +32,4 @@ activity: STRING (optional)
 ** Status Code: 500 (INTERNAL ERROR)
 ```
 * Note: sound_id is equal to 'id' in 'get sound list'
+* If you set 'none' for sound_id, the sound wiil be stopped. (e.g. http://SERVER_HOST/api/sounds/launch/user_id/none)
